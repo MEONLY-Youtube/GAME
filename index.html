@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Sandbox</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Which button is the correct one</h1>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+<a
+  href="https://drive.google.com/file/d/1BeikEyhCGdcpEQA5SDEuJC4oyR5P6kgs/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the third one</button>
+</a>
+<a
+  href="https://drive.google.com/file/d/1pSJzxN8LmuUhwh6HsknzusYE-0eLigK6/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the second one</button>
+</a>
+<a
+  href="https://drive.google.com/file/d/1pSJzxN8LmuUhwh6HsknzusYE-0eLigK6/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the first one</button>
+</a>
+<a
+  href="https://drive.google.com/file/d/1pSJzxN8LmuUhwh6HsknzusYE-0eLigK6/view?usp=sharing.com"
+  target="_blank"
+  class="button-link"
+>
+  <button>its the fourth one</button>
+</a>
+
+<a href="https://old-site.com"></a>
+
+<h1 class="youtube-title">CHOOSE WISELY</h1>
+
+<h1>Number of players: <span id="counter">0</span></h1>
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Game Counter</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+      }
+      #counter {
+        font-size: 48px;
+        color: green;
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Number of players:</h1>
+    <div id="counter">0</div>
+
+    <script>
+      // Get the counter element
+      const counterDisplay = document.getElementById("counter");
+
+      // Load counter from localStorage or start at 0
+      let counter = parseInt(localStorage.getItem("totalPlayers")) || 0;
+
+      // Check if this user has already played
+      if (!localStorage.getItem("hasPlayed")) {
+        counter++; // Increment counter
+        localStorage.setItem("hasPlayed", "true"); // Mark as played
+        localStorage.setItem("totalPlayers", counter); // Save new total
+      }
+
+      // Display the counter
+      counterDisplay.textContent = counter;
+    </script>
+  </body>
+</html>

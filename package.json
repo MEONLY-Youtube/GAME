@@ -1,0 +1,34 @@
+{
+  "name": "html-css",
+  "version": "1.0.0",
+  "description": "A template for HTML and CSS",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve"
+  },
+  "keywords": ["html", "css"],
+  "author": "Kristian",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "11.2.0"
+  }
+}
+
+// Get the counter element from your HTML
+const counterDisplay = document.getElementById("counter");
+
+// This would normally come from your server or initial value
+let counter = 0; // Start at 0 or load from server
+
+// Check if this user has already played
+if (!localStorage.getItem("hasPlayed")) {
+  // First time playing, increment the counter
+  counter++;
+  
+  // Mark as played so refreshing won't increase the counter
+  localStorage.setItem("hasPlayed", "true");
+}
+
+// Update the counter display
+counterDisplay.textContent = counter;
+
